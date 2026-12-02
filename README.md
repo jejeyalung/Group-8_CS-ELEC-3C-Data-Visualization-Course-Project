@@ -11,7 +11,7 @@ https://public.tableau.com/app/profile/julian.edison.yalung/viz/Group8_CSELEC3CD
 | File | What it is |
 |---|---|
 | `cleaned_final.csv` | Prepared dataset: 4,123 economy-years (217 economies, 2005–2023), one row per economy-year |
-| `Dataviz Final Project.twbx` | Tableau packaged workbook with Figures 3–8, the KPI table, and both dashboard views (Analyst and Newsroom) |
+| `Group 8_CS ELEC 3C–Data Visualization Course Project.twbx` | Tableau packaged workbook with Figures 3–8, the KPI table, and both dashboard views (Analyst and Newsroom) |
 | `data_preparation.tflx` | Tableau Prep packaged flow that builds `cleaned_final.csv` from the raw files (inputs are bundled inside) |
 | `eda_figures.py` | Python script that reproduces Figures 1 and 2 |
 | `raw/` | Source files: World Bank DataBank WDI extract (`..._Data.csv`), `WDICountry.csv`, `OGHIST.xlsx` |
